@@ -1,0 +1,9 @@
+# Routing in PlantConnectome
+
+As PlantConnectome is a Flask application at heart, all route handlers are essentially functions.  The routes themselves are defined using a decorator or the `.add_url_rule()` method.
+
+Nonetheless, it may still be beneficial to understand the design principles behind PlantConnectome's routes lest future routes are introduced in the future.
+
+## Overview
+
+ 

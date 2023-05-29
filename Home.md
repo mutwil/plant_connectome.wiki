@@ -6,4 +6,4 @@ This wiki aims to detail the inner-workings of PlantConnectome (i.e., applicatio
 
 If you have any queries regarding this repository or this project (in general), you may reach out to us on:
 
-    [Twitter](https://twitter.com/LabMutwil/)
+1. [Twitter](https://twitter.com/LabMutwil/)
